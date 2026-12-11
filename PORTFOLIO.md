@@ -10,6 +10,7 @@ Projetos pessoais de estudo e desenvolvimento. Os casos abaixo não representam 
 
 | Projeto | Último registro consultado | Resultado | Evidência |
 | --- | --- | --- | --- |
+| QA Portal · FastAPI | 26/11/2026 | 84 testes aprovados: 46 unitários, 4 de integração, 22 de API/páginas e 12 E2E | [Relatório público](https://github.com/Demetrios10/qa-portal-fastapi/blob/main/evidencias/README.md) |
 | Cadastro completo · Playwright | 15/11/2026 | 22 cenários: 20 aprovados e duas falhas do site; 23 capturas | [Relatório público](https://github.com/Demetrios10/automation-demo-playwright-python/blob/main/docs/RESULTADOS.md) |
 | SauceDemo · Playwright | 16/11/2026 | 20 cenários E2E aprovados | [Revisão pública](https://github.com/Demetrios10/saucedemo-playwright-python/blob/main/evidencias/REVISAO-2026-11-16.md) |
 | Cadastro · Selenium | 16/11/2026 | 12 testes sem navegador aprovados; os 11 E2E tiveram erros ao iniciar o Chrome | [Revisão pública](https://github.com/Demetrios10/Automacao-Selenium-Python/blob/main/evidencias/REVISAO-2026-11-16.md) |
@@ -17,7 +18,17 @@ Projetos pessoais de estudo e desenvolvimento. Os casos abaixo não representam 
 | API Monitor · backend | 16/11/2026 | 25 testes aprovados | Repositório privado |
 | API Monitor · Playwright | 16/11/2026 | 43 cenários de interface e um teste do coletor aprovados | Repositório privado |
 
-São execuções locais sob condições diferentes, não indicadores contínuos de CI ou percentuais de cobertura. Cenários ignorados não são contados como aprovados.
+São execuções registradas sob condições diferentes, não indicadores contínuos de CI ou percentuais de cobertura. Cenários ignorados não são contados como aprovados.
+
+## QA Portal · FastAPI
+
+**Objetivo:** construir uma aplicação web e uma API REST para gerenciar tarefas, com prioridade, prazo e regras de transição de status.
+
+**Implementação:** FastAPI, SQLite e Jinja2. Regras de negócio separadas da persistência e da interface HTTP, com Swagger e relógio injetável para testar prazos.
+
+**Validação:** pytest em quatro camadas: regras de negócio, repositórios SQLite, rotas HTTP e fluxos no navegador com Playwright. A execução de referência registrou 84 aprovações e mantém relatórios e capturas por cenário.
+
+[Repositório](https://github.com/Demetrios10/qa-portal-fastapi) · [Relatório de evidências](https://github.com/Demetrios10/qa-portal-fastapi/blob/main/evidencias/README.md)
 
 ## Cadastro completo · Playwright
 
