@@ -14,6 +14,7 @@ Estes são projetos pessoais de estudo e desenvolvimento. Não são sistemas nem
 
 | Projeto | O que foi implementado e validado | Evidências |
 | --- | --- | --- |
+| [Seguro Vida API Tests · FastAPI, Playwright e Python](https://github.com/Demetrios10/seguro-vida-api-tests) | API REST fictícia de propostas de seguro de vida: tabela de decisão, limites de idade e capital, transições de estado e validação de POST, GET, PATCH e DELETE. 36 cenários aprovados na CI. | [Evidências](https://github.com/Demetrios10/seguro-vida-api-tests/tree/main/evidencias) · [CI](https://github.com/Demetrios10/seguro-vida-api-tests/actions/runs/51225942678) |
 | [ServeRest · Playwright e JavaScript](https://github.com/Demetrios10/serverest-api-playwright) | Autenticação, permissões de administrador e usuário comum e operações de usuários e produtos. Aceita instância local para isolamento. | [CI e relatórios](https://github.com/Demetrios10/serverest-api-playwright/actions/workflows/playwright.yml) |
 | [JSONPlaceholder · Playwright e Python](https://github.com/Demetrios10/Automa-o-API) | Cliente HTTP, testes unitários e testes de contrato REST para posts. Escritas são simuladas pela API e não persistem. | [CI e relatórios](https://github.com/Demetrios10/Automa-o-API/actions/workflows/api-tests.yml) |
 
