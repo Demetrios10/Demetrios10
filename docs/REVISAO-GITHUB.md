@@ -16,11 +16,11 @@ O conteúdo privado foi revisado em seus próprios repositórios. Este documento
 | --- | --- |
 | Perfil Demetrios10 | Incluído o cadastro Playwright, atualizados os resultados e próximos passos, preservada a experiência profissional unificada e criada validação dos caminhos locais |
 | Fundamentos-Python | Resultado atualizado; workflow de testes em Python 3.12 e 3.14 |
-| Projeto de cadastro 2 (acesso restrito) | Corrigida contagem de testes, documentados os erros reais do Chrome, CI para unitários e E2E manual opcional |
+| Projeto de cadastro 2 (fora da seleção pública) | Corrigida contagem de testes, documentados os erros reais do Chrome, CI para unitários e E2E manual opcional |
 | api-monitor | Configuração explícita de descoberta do pytest, documentação dos 25 testes e novo workflow de backend |
 | api-monitor-playwright | Comandos com diretório de testes explícito, documentação da divisão real dos Page Objects, ações e cache atualizados |
 | saucedemo-playwright-python | Nova validação dos 20 E2E, descrição corrigida, tópicos organizados e workflow atualizado |
-| Projeto de cadastro 1 (acesso restrito) | POM/evidências revisados, ações atualizadas, integração com o portfólio e problemas externos preservados |
+| Projeto de cadastro 1 (fora da seleção pública) | POM/evidências revisados, ações atualizadas, integração com o portfólio e problemas externos preservados |
 
 ## Resultados e pendências
 
