@@ -6,7 +6,7 @@ São Paulo, Brasil · [LinkedIn](https://www.linkedin.com/in/demetriosalvess) ·
 
 Atuo com qualidade de software em pagamentos e seguros, da análise de requisitos à homologação. Minha prática profissional inclui testes funcionais, exploratórios, regressivos e de API. Nos projetos pessoais, desenvolvo aplicações e automatizo testes com Python, Playwright, Selenium e pytest. Curso pós-graduação em Qualidade de Software pela Unyleya.
 
-[Status report das automações de 13/12/2026](docs/STATUS-AUTOMACAO-2026-12-13.md) · Dashboard, métricas e evidências do GitHub Actions.
+[Status report das automações de 27/12/2026](docs/STATUS-AUTOMACAO-2026-12-27.md) · Dashboard, métricas e evidências do GitHub Actions.
 
 ## Projetos em destaque
 
@@ -17,4 +17,4 @@ Atuo com qualidade de software em pagamentos e seguros, da análise de requisito
 | [ServeRest API](https://github.com/Demetrios10/serverest-api-playwright) | Testes REST com JavaScript e Playwright: autenticação, permissões e operações de usuários e produtos |
 | [SauceDemo](https://github.com/Demetrios10/saucedemo-playwright-python) | Compra ponta a ponta com Python e Playwright, Page Objects e validação de valores no checkout |
 
-O [portfólio técnico](PORTFOLIO.md) reúne os oito projetos públicos de código, as evidências de execução e um resumo do API Monitor, mantido em repositórios privados.
+O [portfólio técnico](PORTFOLIO.md) reúne os seis projetos públicos de código, as evidências de execução e um resumo do API Monitor, mantido em repositórios privados.
