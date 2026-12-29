@@ -18,3 +18,5 @@ Atuo com qualidade de software em pagamentos e seguros, da análise de requisito
 | [SauceDemo](https://github.com/Demetrios10/saucedemo-playwright-python) | Compra ponta a ponta com Python e Playwright, Page Objects e validação de valores no checkout |
 
 O [portfólio técnico](PORTFOLIO.md) reúne os seis projetos públicos de código, as evidências de execução e um resumo do API Monitor, mantido em repositórios privados.
+
+[Guia de manutenção e qualidade](docs/GUIA-MANUTENCAO.md) — arquitetura, comandos de verificação e checklist de revisão.
