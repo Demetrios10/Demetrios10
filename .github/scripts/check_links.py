@@ -32,6 +32,13 @@ def local_path(link: str) -> str:
     return unquote(re.split(r"[?#]", link, maxsplit=1)[0])
 
 
+def resolve_local_link(document: Path, root: Path, target: str) -> Path:
+    """Resolve links relativos ao documento ou à raiz do repositório."""
+    if target.startswith("/"):
+        return root / target.lstrip("/")
+    return document.parent / target
+
+
 def check_document(path: Path, root: Path) -> list[str]:
     name = path.relative_to(root)
     headings: Counter[str] = Counter()
@@ -44,7 +51,7 @@ def check_document(path: Path, root: Path) -> list[str]:
             target = local_path(bracketed or plain)
             if not target:
                 continue
-            destination = root / target.lstrip("/") if target.startswith("/") else path.parent / target
+            destination = resolve_local_link(path, root, target)
             if not destination.resolve().is_relative_to(root) or not destination.exists():
                 errors.append(f"{name}: caminho inválido ou ausente: {target}")
     duplicates = [
